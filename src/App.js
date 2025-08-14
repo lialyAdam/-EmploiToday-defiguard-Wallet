@@ -8,6 +8,7 @@ import './App.css';
 import './assets/css/responsive.css';
 import './assets/css/style.css';
 
+
 import Home from "./pages/home";
 import Services from './pages/services';
 import About from './pages/about';
@@ -15,6 +16,8 @@ import Features from './pages/features';
 import Team from './pages/team';
 import Blog from './pages/blog';
 import Contact from './pages/contact';
+import Wallet from './Wallet';
+
 
 const router = createBrowserRouter([
   {
@@ -48,6 +51,10 @@ const router = createBrowserRouter([
   {
     path: "/contact",
     element: <Contact />,
+  },
+   {
+    path: "/wallet",
+    element: <Wallet />, 
   },
 ]);
 
